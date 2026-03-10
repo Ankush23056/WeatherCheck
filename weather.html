@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ankush">
+    <meta name="description" content="Weather of certain area">
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Weather application</title>
+</head>
+<body>
+    <div class="container">
+        <div class="weather-box" >
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button>Search</button>
+            </div>
+            <div style="line-height: 1.5;">
+                <h3 class="day">Loading...</h3>
+                <div class="date">Loading...</div>
+                <div class="location">Loading...</div>
+
+            </div>
+
+            <div class="weather-temp">
+                <div>
+                    <i class="fa-regular fa-sun" style="font-size: 3rem; margin: 5px;"></i>
+                </div>
+                <h2 class="temp">Loading...</h2>
+                <div class="main">
+                    <div class="right">
+                        <i class="fa-solid fa-droplet"></i>
+                        <div class="item">
+                            <h5 class="humidity">Loading...</h5>
+                            <h5>Humidity</h5>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <i class="fa-solid fa-wind"></i>
+                        <div class="item">
+                            <h5 class="wind">Loading...</h5>
+                            <h5>Wind Speed</h5>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="weather.js" defer></script>
+</body>
+
+</html>
